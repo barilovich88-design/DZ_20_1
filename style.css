@@ -1,38 +1,104 @@
-nav {
-  background: pink;
-  font-family: sans-serif;
-  padding: 15px 30px;
-  border-radius: 10px;
-  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.5)
-  margin-bottom: 30px;
-  text-align: center;
-  }
-
-  nav a:link {
-  text-decoration: none;
-  color: 4#90e2;
-  font-weight: 500;
-  margin: 0 10px;
-  transition: 0.3s;  
-  }
-
-  nav a:hover {
-  color: #2c3e50;
-
-  }
-
-.container {
-background: yellow;
-padding: 30px;
-border-radius: 12px;
-box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
-width: 100%;
-max-width: 400px;
-text-align: center;
-margin: 40px;
+/* Общие стили */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f7fa;
+    margin: 0;
+    padding: 0;
+    color: #333;
 }
 
-#priclad {
-background:blue;
-color:white;  
+/* Контейнер */
+.container {
+    width: 80%;
+    margin: 20px auto;
+    line-height: 1.6;
+}
+
+/* Заголовки */
+h1 {
+    text-align: center;
+    color: #2c3e50;
+    margin-top: 20px;
+}
+
+h2 {
+    color: #34495e;
+}
+
+.subtitle {
+    text-align: center;
+    margin-top: 30px;
+}
+
+/* Меню */
+.menu {
+    list-style: none;
+    padding: 0;
+    text-align: center;
+    margin-top: 10px;
+}
+
+.menu li {
+    display: inline-block;
+    margin: 0 10px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: white;
+    background-color: #3498db;
+    padding: 8px 15px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    background-color: #2980b9;
+}
+
+/* Навигация сверху */
+nav {
+    background-color: #2c3e50;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Картинки */
+img {
+    display: block;
+    margin: 20px auto;
+    border-radius: 10px;
+}
+
+/* Параграфы */
+p {
+    margin-bottom: 15px;
+}
+
+/* Горизонтальная линия */
+hr {
+    margin: 30px 0;
+    border: none;
+    height: 1px;
+    background-color: #ccc;
+}
+
+/* Ссылки */
+a {
+    color: #3498db;
+}
+
+a:hover {
+    color: #1d6fa5;
 }
